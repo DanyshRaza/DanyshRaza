@@ -14,4 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-leeds beckett
+Leeds Beckett University Student
+I love coding and want to get better at it, currently focusing on python
