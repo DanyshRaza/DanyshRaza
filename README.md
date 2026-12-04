@@ -9,7 +9,7 @@ Programming Skills
 - Jupyter Notebooks
 - Visual Studio Code
 
-  Projects
+Projects
 - Vehicle Expense Tracker
 A Python command-line program that reads vehicle expenses from a CSV file and calculates total spending, average expenses, highest and lowest expenses, and spending by category.
 
